@@ -194,16 +194,16 @@ GET /admin
 
 A exclusão de usuários também exige permissão de administrador.
 
-## 🎯 Objetivo
+## Objetivo
 
-Este projeto foi desenvolvido com o bjetivo de praticar e consolidar conhecimentos em desenvolvimentoo de APIs REST com Python e FastAPI.
+Este projeto foi desenvolvido com o objetivo de praticar e consolidar conhecimentos em desenvolvimento de APIs REST com Python e FastAPI.
 
 Durante o desenvolvimento foram aplicados conceitos de:
 
-• Desenvolvimento de APIs REST
-• Banco de dados com SQLAlchemy e SQLite
-• Validação de dados com Pydantic
-• Autenticação e autorização com JWT
-• Controle de acesso por níveis de usuário
-• Testes automatizados com Pytest
-• Organização e versionamento de código com Git e GitHub
+- Desenvolvimento de APIs REST
+- Banco de dados com SQLAlchemy e SQLite
+- Validação de dados com Pydantic
+- Autenticação e autorização com JWT
+- Controle de acesso por níveis de usuário
+- Testes automatizados com Pytest
+- Organização e versionamento de código com Git e GitHub
